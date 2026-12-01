@@ -23,6 +23,8 @@ Run the notebooks in numerical order:
 5. 05_degradation_pipeline.ipynb
 6. 06_degradation_experiments.ipynb
 7. 07_failure_analysis.ipynb
+8. 08_open_set_aligned_evaluation.ipynb
+9. 09_capture_degradation_attack.ipynb
 
 
 ## Repository
