@@ -1,0 +1,6 @@
+metric,value
+rank_1_accuracy,0.11229314420803782
+rank_5_accuracy,0.19739952718676124
+mean_true_similarity,0.950340747833252
+mean_strongest_impostor_similarity,0.9654152989387512
+mean_similarity_margin,-0.015074515715241432

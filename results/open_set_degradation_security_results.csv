@@ -1,0 +1,4 @@
+condition,total_unknown_probes,detector_failures,matched_by_recognizer,matcher_false_accepts,matcher_rejections,overall_rejections,overall_rejection_rate
+clean,199,0,199,0,199,199,1.0
+unknown_blur_severe,199,198,1,0,1,199,1.0
+unknown_jpeg_severe,199,199,0,0,0,199,1.0

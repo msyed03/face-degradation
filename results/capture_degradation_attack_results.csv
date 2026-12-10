@@ -1,0 +1,3 @@
+condition,total_probes,detector_failures,wrong_identity_assignments,remained_correct,attack_failure_count,attack_failure_rate,identity_confusion_rate,detector_failure_rate
+severe_blur,100,100,0,0,100,1.0,0.0,1.0
+severe_jpeg,100,100,0,0,100,1.0,0.0,1.0

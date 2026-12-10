@@ -1,0 +1,11 @@
+metric,value
+selected_threshold,0.37629371881484985
+known_evaluation_probes,421.0
+known_rank_1_correct,421.0
+known_false_rejections,0.0
+clean_unknown_probes,199.0
+clean_unknown_false_accepts,0.0
+severe_blur_detector_failures,198.0
+severe_blur_false_accepts,0.0
+severe_jpeg_detector_failures,199.0
+severe_jpeg_false_accepts,0.0

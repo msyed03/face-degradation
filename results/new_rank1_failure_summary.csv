@@ -1,0 +1,13 @@
+condition,degradation,severity,new_rank_1_failures,new_rank_1_failure_rate
+blur_mild,blur,mild,3,0.0035460992907801418
+blur_moderate,blur,moderate,16,0.018912529550827423
+blur_severe,blur,severe,71,0.08392434988179669
+illumination_mild,illumination,mild,0,0.0
+illumination_moderate,illumination,moderate,5,0.00591016548463357
+illumination_severe,illumination,severe,10,0.01182033096926714
+jpeg_compression_mild,jpeg_compression,mild,4,0.004728132387706856
+jpeg_compression_moderate,jpeg_compression,moderate,8,0.009456264775413711
+jpeg_compression_severe,jpeg_compression,severe,37,0.04373522458628842
+resolution_reduction_mild,resolution_reduction,mild,0,0.0
+resolution_reduction_moderate,resolution_reduction,moderate,5,0.00591016548463357
+resolution_reduction_severe,resolution_reduction,severe,19,0.022458628841607566
