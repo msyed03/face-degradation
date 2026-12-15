@@ -35,6 +35,7 @@ Run the notebooks in numerical order:
 7. 07_failure_analysis.ipynb
 8. 08_open_set_aligned_evaluation.ipynb
 9. 09_capture_degradation_attack.ipynb
+10. 10_final_validation_efficiency.ipynb
 
 The `results/` folder contains the tables, plots, and summaries reported in the paper.
 
